@@ -1,0 +1,14 @@
+# Get the token from @BotFather for @jeddahplus_bot
+BOT_TOKEN=
+
+# Your own Telegram user id (or a group id) - receives leads, receipts and messages for Sara.
+# Get your id from @userinfobot
+ADMIN_CHAT_ID=
+
+# Payment details (shown to customers exactly as written here)
+PAYPAL_EMAIL=
+BANK_NAME=Arab National Bank
+BANK_IBAN=SA2030100991105036932614
+BANK_HOLDER=Jeddah Plus
+BARQ_PHONE=0591017437
+BARQ_NAME=Jeddah Plus
